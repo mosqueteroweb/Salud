@@ -10,6 +10,14 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
 
 <div class="grid cards" markdown>
 
+- [__🛠️ 6 Reparaciones de bricolaje en el hogar con acabado profesional__](utilidades/6-reparaciones-bricolaje-hogar-acabado-profesional.md)
+
+    ---
+
+    Guía paso a paso para cambiar un azulejo roto, sellar silicona con bordes rectos y restaurar madera, mármol y esquinas agrietadas.
+
+    [:octicons-arrow-right-24: Leer](utilidades/6-reparaciones-bricolaje-hogar-acabado-profesional.md)
+
 - [__🪢 2 Técnicas geniales de nudos: Amarre a clavo y anclaje de anilla__](utilidades/tecnicas-geniales-nudos-amarre-clavo-anilla.md)
 
     ---
@@ -81,13 +89,5 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
     Sentadilla isométrica contra la pared con rotaciones oblicuas para activar el core profundo protegiendo la zona lumbar.
 
     [:octicons-arrow-right-24: Leer](salud/rutina-wall-sit-abdomen-oblicuos.md)
-
-- [__🍳 Cómo limpiar los filtros de la campana extractora sin frotar__](utilidades/limpiar-filtros-campana-extractora-grasa.md)
-
-    ---
-
-    Fórmula desengrasante con agua hirviendo y bicarbonato para disolver grasa incrustada en minutos.
-
-    [:octicons-arrow-right-24: Leer](utilidades/limpiar-filtros-campana-extractora-grasa.md)
 
 </div>

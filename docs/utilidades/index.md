@@ -198,6 +198,14 @@ Herramientas, trucos y recursos prácticos que facilitan las tareas del día a d
 
     [:octicons-arrow-right-24: Leer](vela-infinita-casera-cortes-de-luz.md)
 
+- [__6 reparaciones de bricolaje en el hogar con acabado profesional__](6-reparaciones-bricolaje-hogar-acabado-profesional.md)
+
+    ---
+
+    Sustitución de azulejos, silicona perfecta con cinta, masilla en puertas de madera, grietas en mármol y esquinas de pared.
+
+    [:octicons-arrow-right-24: Leer](6-reparaciones-bricolaje-hogar-acabado-profesional.md)
+
 </div>
 
 ## Ropa y cuidado
