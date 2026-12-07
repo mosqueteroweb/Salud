@@ -10,6 +10,14 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
 
 <div class="grid cards" markdown>
 
+- [__🥤 El truco de la Coca-Cola para desatascar el fregadero__](utilidades/truco-coca-cola-desatascar-fregadero.md)
+
+    ---
+
+    Método casero con Coca-Cola, bicarbonato, agua caliente y vinagre para disolver grasa y desprender atascos del desagüe.
+
+    [:octicons-arrow-right-24: Leer](utilidades/truco-coca-cola-desatascar-fregadero.md)
+
 - [__🛠️ 6 Reparaciones de bricolaje en el hogar con acabado profesional__](utilidades/6-reparaciones-bricolaje-hogar-acabado-profesional.md)
 
     ---
@@ -81,13 +89,5 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
     Guía práctica y basada en experiencia real: preoperatorio, anestesia, proceso quirúrgico y pautas semana a semana.
 
     [:octicons-arrow-right-24: Leer](salud/operacion-hernia-inguinal-guia-y-recuperacion.md)
-
-- [__🧘 Rutina en pared (Wall-Sit) para abdomen, core y oblicuos__](salud/rutina-wall-sit-abdomen-oblicuos.md)
-
-    ---
-
-    Sentadilla isométrica contra la pared con rotaciones oblicuas para activar el core profundo protegiendo la zona lumbar.
-
-    [:octicons-arrow-right-24: Leer](salud/rutina-wall-sit-abdomen-oblicuos.md)
 
 </div>

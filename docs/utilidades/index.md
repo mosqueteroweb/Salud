@@ -206,6 +206,14 @@ Herramientas, trucos y recursos prácticos que facilitan las tareas del día a d
 
     [:octicons-arrow-right-24: Leer](6-reparaciones-bricolaje-hogar-acabado-profesional.md)
 
+- [__El truco de la Coca-Cola para desatascar el fregadero__](truco-coca-cola-desatascar-fregadero.md)
+
+    ---
+
+    Método casero paso a paso con Coca-Cola, bicarbonato, agua caliente y vinagre para despegar y retirar atascos en el desagüe.
+
+    [:octicons-arrow-right-24: Leer](truco-coca-cola-desatascar-fregadero.md)
+
 </div>
 
 ## Ropa y cuidado
