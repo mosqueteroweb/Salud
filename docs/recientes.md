@@ -10,6 +10,14 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
 
 <div class="grid cards" markdown>
 
+- [__😷 Cómo ajustar una mascarilla quirúrgica para lograr un sellado hermético__](salud/como-ajustar-mascarilla-quirurgica-cierre-hermetico.md)
+
+    ---
+
+    Técnica de nudo y pliegue (knot and tuck) para eliminar fugas laterales y sellar cualquier mascarilla quirúrgica al rostro.
+
+    [:octicons-arrow-right-24: Leer](salud/como-ajustar-mascarilla-quirurgica-cierre-hermetico.md)
+
 - [__🥤 El truco de la Coca-Cola para desatascar el fregadero__](utilidades/truco-coca-cola-desatascar-fregadero.md)
 
     ---
@@ -81,13 +89,5 @@ Los últimos 10 artículos añadidos a la wiki, ordenados cronológicamente desd
     Comparativa completa entre el ESP32 clásico, S2, S3, C3 y C6: núcleos, Bluetooth 5, RISC-V y criterios de compra.
 
     [:octicons-arrow-right-24: Leer](utilidades/guia-definitiva-esp32-que-elegir.md)
-
-- [__🏥 Operación de hernia inguinal: cirugía con malla y recuperación__](salud/operacion-hernia-inguinal-guia-y-recuperacion.md)
-
-    ---
-
-    Guía práctica y basada en experiencia real: preoperatorio, anestesia, proceso quirúrgico y pautas semana a semana.
-
-    [:octicons-arrow-right-24: Leer](salud/operacion-hernia-inguinal-guia-y-recuperacion.md)
 
 </div>
