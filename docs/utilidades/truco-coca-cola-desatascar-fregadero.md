@@ -12,7 +12,11 @@ tags:
 
 *Demostración paso a paso para disolver y despegar residuos en el desagüe de la cocina con productos cotidianos. Fuente: Instagram ([@lolaresuelve](https://www.instagram.com/reel/DgDb6epN-qZ/)).*
 
-Cuando el fregadero empieza a tragar lento o desprende malos olores por acumulación de grasa y restos orgánicos, esta combinación casera ayuda a ablandar la suciedad adherida y provocar una reacción efervescente que facilita la limpieza del desagüe.
+Cuando el fregadero está atascado por acumulación de grasa y restos orgánicos, esta combinación casera busca ablandar la suciedad adherida y provocar una reacción efervescente en el desagüe.
+
+!!! warning "Advertencia importante sobre su eficacia y el vídeo"
+    * **Solo puede servir si el atasco es completo y el sumidero no traga**: para que la Coca-Cola actúe sobre el tapón, necesita **quedarse retenida arriba** en contacto con la obstrucción durante el tiempo de reposo. Si el desagüe sigue tragando aunque sea despacio y el líquido se va tubería abajo, el truco no sirve.
+    * **Vídeo generado con IA**: el vídeo original parece estar hecho con inteligencia artificial (de hecho, en la publicación original figura la etiqueta `#syntheticperformer`), especialmente la escena en la que una gran masa de suciedad sube por sí sola desde el desagüe, algo poco realista en un atasco doméstico real.
 
 ---
 
